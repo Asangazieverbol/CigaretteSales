@@ -9,7 +9,7 @@ from aiogram.fsm.storage.memory import MemoryStorage
 import asyncio
 
 
-TOKEN = "7500212968:AAH-EwzGaBfqdMOGZjphkbSa3aYGzUqr-ZQ"
+TELEGRAM_TOKEN = "YOUR_NEW_TOKEN_HERE"
 
 
 CIGARETTES = {
